@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arise Tech | صانعو النخبة</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Cairo', sans-serif; background: #0b0f19; }
+    .gradient-text {
+      background: linear-gradient(135deg, #60a5fa, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.4); }
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .mobile-menu { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+    .mobile-menu.open { max-height: 200px; }
+    #back-to-top { opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+    #back-to-top.visible { opacity: 1; pointer-events: auto; }
+  </style>
+</head>
+<body class="text-slate-200">
+  <header class="sticky top-0 z-50 bg-[#0b0f19]/90 backdrop-blur border-b border-slate-800/60">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="text-2xl font-black tracking-wider text-blue-500 flex items-center gap-2">
+        <span class="w-3 h-3 bg-cyan-400 rounded-full animate-pulse"></span> ARISE TECH
+      </div>
+      <nav class="hidden md:flex gap-8 text-sm font-semibold">
+        <a href="#about" class="text-slate-400 hover:text-blue-400 transition">من نحن</a>
+        <a href="#ecosystem" class="text-slate-400 hover:text-blue-400 transition">المنظومة</a>
+        <a href="#testimonials" class="text-slate-400 hover:text-blue-400 transition">شهادات</a>
+        <a href="#roadmap" class="text-slate-400 hover:text-blue-400 transition">الخارطة</a>
+        <a href="#contact" class="text-slate-400 hover:text-blue-400 transition">تواصل</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-slate-400 hover:text-white text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu md:hidden bg-[#0b0f19]/95 px-6 border-b border-slate-800">
+      <a href="#about" class="block py-3 text-slate-400 hover:text-blue-400 transition border-b border-slate-800/50">من نحن</a>
+      <a href="#ecosystem" class="block py-3 text-slate-400 hover:text-blue-400 transition border-b border-slate-800/50">المنظومة</a>
+      <a href="#testimonials" class="block py-3 text-slate-400 hover:text-blue-400 transition border-b border-slate-800/50">شهادات</a>
+      <a href="#roadmap" class="block py-3 text-slate-400 hover:text-blue-400 transition border-b border-slate-800/50">الخارطة</a>
+      <a href="#contact" class="block py-3 text-slate-400 hover:text-blue-400 transition">تواصل معنا</a>
+    </div>
+  </header>
+
+  <section class="max-w-6xl mx-auto px-6 py-16 md:py-28 grid md:grid-cols-12 gap-12 items-center">
+    <div class="md:col-span-7 space-y-6 reveal">
+      <span class="inline-flex items-center gap-2 text-cyan-400 font-bold text-xs uppercase bg-cyan-500/10 px-4 py-1.5 rounded-full border border-cyan-500/20">منظومة التطوير المتكاملة</span>
+      <h1 class="text-5xl md:text-7xl font-black leading-tight">اصنع نسختك <br><span class="gradient-text">الأقوى عقلاً وبدناً</span></h1>
+      <p class="text-slate-400 text-lg leading-relaxed max-w-xl">في <span class="text-blue-400 font-bold">Arise Tech</span>، ندمج بين الاستراتيجية وتطوير الذات وبناء الجسد لنصنع جيلاً متميزاً من النخبة القادرة على التفوق والقيادة.</p>
+      <div class="pt-4 flex flex-wrap gap-4">
+        <a href="#ecosystem" class="bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-lg shadow-blue-600/20 hover:-translate-y-1">استكشف منصاتنا</a>
+        <a href="#" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold px-8 py-4 rounded-xl transition-all duration-300 border border-slate-700 flex items-center gap-2 hover:-translate-y-1"><span>انضم للمجتمع العام</span> <span class="text-green-500">📢</span></a>
+      </div>
+    </div>
+    <div class="md:col-span-5 relative group reveal">
+      <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-2xl blur opacity-30 group-hover:opacity-50 transition duration-700"></div>
+      <div class="relative bg-[#111726] border border-slate-700 rounded-2xl overflow-hidden shadow-2xl">
+        <img src="https://i.postimg.cc/v1JpNvWK/IMG-5085.png" alt="Arise Tech Logo" class="w-full h-64 md:h-80 object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="max-w-4xl mx-auto px-6 py-20 border-t border-slate-900/60 reveal">
+    <div class="text-center space-y-6 p-10 rounded-3xl bg-gradient-to-b from-slate-900/50 to-transparent border border-slate-800/50">
+      <h2 class="text-3xl font-black text-white">رؤيتنا: بناء النخبة</h2>
+      <p class="text-slate-400 text-lg leading-relaxed max-w-2xl mx-auto">نحن مظلة تقنية وتطويرية طموحة تسعى لإعادة تعريف التميز الشخصي. نؤمن بأن القوة الحقيقية تنبع من التوازن؛ عقول حادة تفكر استراتيجياً، وأجساد قوية تُبنى باحترافية. نوفر لك البيئة والمجتمعات التي تدفعك للوصول إلى أقصى إمكانياتك مجاناً بالكامل.</p>
+    </div>
+  </section>
+
+  <section id="ecosystem" class="bg-[#090d16] py-20 border-y border-slate-900 reveal">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center space-y-3 mb-16">
+        <h2 class="text-3xl md:text-4xl font-black">تفرعات المنظومة</h2>
+        <p class="text-slate-400 text-lg">البيئات التدريبية المصممة خصيصاً لأجلك</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Chess Card with updated links -->
+        <div class="bg-[#111726] border border-slate-800/60 p-8 rounded-2xl flex flex-col card-hover hover:border-blue-500/50">
+          <div class="space-y-4 mb-8">
+            <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center text-2xl">♟️</div>
+            <h3 class="text-2xl font-bold text-white">موقع "فصل النخبة" للشطرنج</h3>
+            <p class="text-slate-400 leading-relaxed">بدأنا منذ يومين بـ 7 مبتدئين. بيئة استراتيجية مستوحاة من "الغرفة البيضاء" لبناء العقل التكتيكي. نهدف إلى إنشاء مجتمع من المفكرين والمحللين عبر الشطرنج.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3 mt-auto">
+            <a href="https://share.google/amQEw404XNhWctCZT" target="_blank" rel="noopener noreferrer" class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition text-center shadow-md shadow-blue-600/10">زيارة المنصة</a>
+            <a href="https://chat.whatsapp.com/KQgAKFKIORoILN2uLb4kze?s=cl&p=a&ilr=1&amv=0" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-300 py-3 px-4 rounded-xl text-sm transition text-center border border-slate-700">مجتمع الشطرنج (واتساب)</a>
+          </div>
+        </div>
+        <!-- Fitness Card (unchanged) -->
+        <div class="bg-[#111726] border border-slate-800/60 p-8 rounded-2xl flex flex-col card-hover hover:border-cyan-500/50">
+          <div class="space-y-4 mb-8">
+            <div class="w-12 h-12 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center text-2xl">💪</div>
+            <h3 class="text-2xl font-bold text-white">منصة Arise Fitness</h3>
+            <p class="text-slate-400 leading-relaxed">مجتمع اللياقة البدنية عاد اليوم من الصفر. نقدم نظماً تدريبية مخصصة حسب نوع الجسم ومكان التمرين. نضمن لك بناء "فورما فخمة" في وقت قياسي وبأعلى كفاءة.</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3 mt-auto">
+            <a href="#" class="bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition text-center shadow-md shadow-cyan-600/10">جروب التمارين المجاني</a>
+            <span class="bg-slate-800/50 text-slate-500 py-3 px-4 rounded-xl text-sm font-semibold text-center border border-slate-800 select-none cursor-not-allowed">موقع التمارين (قريباً)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="max-w-6xl mx-auto px-6 py-20 border-t border-slate-900/60 reveal">
+    <div class="text-center space-y-3 mb-12"><h2 class="text-3xl md:text-4xl font-black">ماذا يقول أعضاؤنا؟</h2><p class="text-slate-400">تجارب حقيقية من داخل المنظومة</p></div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-[#111726] border border-slate-800/60 p-6 rounded-2xl card-hover"><p class="text-slate-300 mb-4 leading-relaxed">"بدأت الشطرنج من الصفر مع فصل النخبة. في يومين فقط فهمت أساسيات التكتيك وأصبحت متحمساً للاستمرار."</p><div class="flex items-center gap-3"><div class="w-10 h-10 bg-blue-500/20 rounded-full flex items-center justify-center text-blue-400 font-bold">م</div><div><div class="text-white font-bold text-sm">محمد</div><div class="text-slate-500 text-xs">عضو جديد في الشطرنج</div></div></div></div>
+      <div class="bg-[#111726] border border-slate-800/60 p-6 rounded-2xl card-hover"><p class="text-slate-300 mb-4 leading-relaxed">"عدت للتمرين بعد انقطاع. جروب Arise Fitness ساعدني أستعيد حماسي بسرعة، والجدول المصمم لي خصيصاً فرق معي."</p><div class="flex items-center gap-3"><div class="w-10 h-10 bg-cyan-500/20 rounded-full flex items-center justify-center text-cyan-400 font-bold">س</div><div><div class="text-white font-bold text-sm">سامح</div><div class="text-slate-500 text-xs">عائد للتمارين اليوم</div></div></div></div>
+      <div class="bg-[#111726] border border-slate-800/60 p-6 rounded-2xl card-hover"><p class="text-slate-300 mb-4 leading-relaxed">"أول مرة أشوف مجتمع يهتم بالعقل والجسم معاً. المنظومة دي مختلفة عن أي حاجة تانية."</p><div class="flex items-center gap-3"><div class="w-10 h-10 bg-emerald-500/20 rounded-full flex items-center justify-center text-emerald-400 font-bold">ن</div><div><div class="text-white font-bold text-sm">نور</div><div class="text-slate-500 text-xs">متابع للمنظومة</div></div></div></div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="bg-[#090d16] py-20 border-y border-slate-900 reveal">
+    <div class="max-w-6xl mx-auto px-6"><div class="text-center space-y-3 mb-16"><h2 class="text-3xl md:text-4xl font-black">خارطة الطريق</h2><p class="text-slate-400 text-lg">خطتنا للمستقبل القريب</p></div>
+    <div class="relative"><div class="absolute right-4 md:right-1/2 top-0 bottom-0 w-0.5 bg-slate-800"></div><div class="space-y-8">
+      <div class="relative flex flex-col md:flex-row items-center md:justify-end gap-4 md:gap-8"><div class="md:w-1/2 md:text-left text-right w-full pr-12 md:pr-0"><div class="bg-[#111726] border border-emerald-500/30 p-5 rounded-xl"><span class="text-emerald-400 text-xs font-bold">✓ مكتمل</span><h4 class="text-white font-bold mt-1">إعادة إطلاق مجتمع اللياقة</h4><p class="text-slate-400 text-sm mt-1">اليوم</p></div></div><div class="absolute right-3 md:right-1/2 md:-translate-x-1/2 w-3 h-3 bg-emerald-500 rounded-full border-2 border-[#090d16]"></div></div>
+      <div class="relative flex flex-col md:flex-row items-center md:justify-start gap-4 md:gap-8"><div class="md:w-1/2 w-full pl-12 md:pl-8"><div class="bg-[#111726] border border-emerald-500/30 p-5 rounded-xl"><span class="text-emerald-400 text-xs font-bold">✓ مكتمل</span><h4 class="text-white font-bold mt-1">إطلاق مجتمع الشطرنج</h4><p class="text-slate-400 text-sm mt-1">منذ يومين</p></div></div><div class="absolute left-3 md:left-1/2 md:translate-x-1/2 w-3 h-3 bg-emerald-500 rounded-full border-2 border-[#090d16]"></div></div>
+      <div class="relative flex flex-col md:flex-row items-center md:justify-end gap-4 md:gap-8"><div class="md:w-1/2 md:text-left text-right w-full pr-12 md:pr-0"><div class="bg-[#111726] border border-blue-500/30 p-5 rounded-xl"><span class="text-blue-400 text-xs font-bold">● قيد التنفيذ</span><h4 class="text-white font-bold mt-1">موقع Arise Tech الرئيسي</h4><p class="text-slate-400 text-sm mt-1">الآن</p></div></div><div class="absolute right-3 md:right-1/2 md:-translate-x-1/2 w-3 h-3 bg-blue-500 rounded-full border-2 border-[#090d16] animate-pulse"></div></div>
+      <div class="relative flex flex-col md:flex-row items-center md:justify-start gap-4 md:gap-8"><div class="md:w-1/2 w-full pl-12 md:pl-8"><div class="bg-[#111726] border border-slate-700 p-5 rounded-xl opacity-70"><span class="text-slate-500 text-xs font-bold">○ قادم</span><h4 class="text-white font-bold mt-1">إطلاق موقع التمارين</h4><p class="text-slate-400 text-sm mt-1">صيف 2025</p></div></div><div class="absolute left-3 md:left-1/2 md:translate-x-1/2 w-3 h-3 bg-slate-700 rounded-full border-2 border-[#090d16]"></div></div>
+    </div></div></div>
+  </section>
+
+  <footer id="contact" class="bg-[#0b0f19] py-16 border-t border-slate-900 reveal">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+      <div class="space-y-3"><div class="text-2xl font-black text-blue-500">ARISE TECH</div><p class="text-slate-400 text-sm leading-relaxed">منظومة متكاملة لصناعة النخبة عقلاً وبدناً. ندمج الاستراتيجية واللياقة في بيئة واحدة.</p></div>
+      <div class="space-y-2"><h4 class="text-white font-bold">روابط سريعة</h4><a href="#about" class="block text-slate-400 hover:text-blue-400 text-sm transition">من نحن</a><a href="#ecosystem" class="block text-slate-400 hover:text-blue-400 text-sm transition">المنظومة</a><a href="#roadmap" class="block text-slate-400 hover:text-blue-400 text-sm transition">خارطة الطريق</a><button onclick="copySiteLink()" class="text-left text-slate-400 hover:text-blue-400 text-sm transition mt-2 underline underline-offset-2">📋 نسخ رابط الموقع</button></div>
+      <div class="bg-[#111726] border border-slate-800/60 p-6 rounded-2xl"><h4 class="text-white font-bold mb-4 text-lg">تواصل معنا</h4><form id="contactForm" class="space-y-4" onsubmit="return sendToWhatsApp(event)"><input type="text" id="contactName" required placeholder="الاسم أو اللقب" class="w-full bg-slate-800/60 border border-slate-700 rounded-lg p-3 text-white text-sm outline-none focus:border-blue-500 transition"><textarea id="contactMessage" required rows="3" placeholder="اكتب رسالتك أو استفسارك هنا..." class="w-full bg-slate-800/60 border border-slate-700 rounded-lg p-3 text-white text-sm outline-none focus:border-blue-500 transition"></textarea><button type="submit" class="w-full bg-green-600 hover:bg-green-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition text-center shadow-md shadow-green-600/10 flex items-center justify-center gap-2"><span>📱</span> إرسال إلى واتساب</button></form></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 pt-8 mt-8 border-t border-slate-800/50 text-center text-slate-500 text-sm">© 2026 Arise Tech. جميع الحقوق محفوظة لـ صانعي النخبة.</div>
+  </footer>
+
+  <button id="back-to-top" class="fixed bottom-6 right-6 bg-blue-600 hover:bg-blue-500 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center text-xl transition z-50" title="العودة للأعلى">↑</button>
+
+  <script>
+    const whatsappNumbers = ["201118449087", "201131543403"];
+    function sendToWhatsApp(event) {
+      event.preventDefault();
+      const name = document.getElementById("contactName").value.trim();
+      const message = document.getElementById("contactMessage").value.trim();
+      if (!name || !message) return alert("يرجى ملء جميع الحقول");
+      const randomNumber = whatsappNumbers[Math.floor(Math.random() * whatsappNumbers.length)];
+      window.open(`https://wa.me/${randomNumber}?text=${encodeURIComponent(`مرحباً، أنا ${name}.\n\n${message}`)}`, "_blank");
+      return false;
+    }
+    function copySiteLink() {
+      const url = window.location.href;
+      navigator.clipboard.writeText(url).then(() => alert("✅ تم نسخ رابط الموقع!")).catch(() => prompt("انسخ الرابط يدوياً:", url));
+    }
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.remove('open')));
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); }); }, { threshold: 0.15 });
+    reveals.forEach(el => revealObserver.observe(el));
+    const backBtn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => backBtn.classList.toggle('visible', window.scrollY > 400));
+    backBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>
